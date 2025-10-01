@@ -1,0 +1,33 @@
+/* Asegura que el HTML y el Body ocupen toda la altura de la página */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+   
+/* Contenedor principal de la página de registro */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    background-color: white;
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Tarjeta del formulario de registro */
+.login-card {
+    padding: 40px;
+    border-radius: 50px; /* Esquinas más redondeadas */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra más pronunciada */
+    text-align: center;
+}
+  
+/* Estilo para los campos de entrada de texto */
+.form-control {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 50px; /* Bordes redondeados */
+}

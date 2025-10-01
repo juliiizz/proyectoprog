@@ -1,0 +1,174 @@
+.contact-page-container {
+  display: flex; /* Habilita Flexbox para colocar elementos uno al lado del otro */
+  flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+  justify-content: center; /* Centra los elementos horizontalmente */
+  align-items: flex-start; /* Alinea los elementos al inicio del eje transversal */
+  padding: 20px; /* Espaciado interno general */
+  gap: 30px; /* Espacio entre el formulario y el mapa */
+  max-width: 1200px; /* Limita el ancho máximo del contenedor */
+  margin: 0 auto; /* Centra el contenedor en la página */
+}
+
+/*FORMULARIO*/
+.contact-form {
+  flex: 1; /* Permite que el formulario ocupe el espacio disponible */
+  min-width: 350px; /* Ancho mínimo para el formulario antes de envolverse */
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #fff;
+  border-radius: 50px;
+}
+
+.contact-form .titulos {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  font-family: 'Inter', sans-serif;
+}
+
+.contact-form .form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.contact-form .form-control {
+  width: 100%; /* Los inputs ocupan todo el ancho de su contenedor */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 40px;
+  box-sizing: border-box; /* Incluye padding y borde en el ancho total */
+
+}
+
+.contact-form .form-text {
+  font-size: 0.85em;
+  color: #6c757d; /* Color de texto para notas pequeñas */
+}
+
+/* Estilos para el botón de enviar */
+.contact-form .btn-primary {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+/*MAPA*/
+.contact-map {
+  flex: 1; /* Permite que el mapa ocupe el espacio disponible */
+  min-width: 450px; /* Ancho mínimo para el mapa antes de envolverse */
+  height: 450px; /* Altura fija para el mapa */
+  border-radius: 15px;
+  overflow: hidden; /* Asegura que el iframe no se salga de los bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-map iframe {
+  width: 100%; /* El iframe ocupa el 100% del contenedor */
+  height: 100%; /* El iframe ocupa el 100% del contenedor */
+  border: none; /* Elimina el borde por defecto del iframe */
+}
+
+
+
+
+/* Estilos para los mensajes del formulario (éxito/error) */
+#formMessages {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.alert-success {
+  color: #155724;
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
+
+
+
+/* Estilos para la sección de Preguntas Frecuentes */
+.faq-section {
+  max-width: 1200px;
+  margin: 40px auto 20px auto; /* Margen superior para separarlo del contenido principal */
+  padding: 20px;
+  text-align: center;
+}
+
+.faq-section h2 {
+  font-size: 2.25rem; /* Equivalente a text-3xl de Tailwind */
+  font-weight: 700; /* Equivalente a font-bold de Tailwind */
+  color: #1a202c; /* Equivalente a gray-800 de Tailwind */
+  margin-bottom: 1.5rem; /* Equivalente a mb-6 de Tailwind */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centra el título */
+}
+
+.faq-section p {
+  font-size: 1.125rem; /* Equivalente a text-lg de Tailwind */
+  color: #4a5568; /* Equivalente a gray-700 de Tailwind */
+  margin-bottom: 1rem; /* Equivalente a mb-4 de Tailwind */
+}
+
+
+
+
+
+
+
+/* Media queries para responsividad */
+@media (max-width: 992px) {
+  .contact-page-container {
+      flex-direction: column; /* Apila los elementos en pantallas más pequeñas */
+      align-items: center; /* Centra los elementos cuando están apilados */
+  }
+
+  .contact-form,
+  .contact-map {
+      width: 90%; /* Ancho completo para ambos elementos */
+      max-width: 600px; /* Limita el ancho máximo en tabletas */
+      margin-bottom: 20px; /* Espacio entre el formulario y el mapa */
+  }
+
+  .contact-map {
+      height: 350px; /* Ajusta la altura del mapa para pantallas más pequeñas */
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-form,
+  .contact-map {
+      min-width: unset; /* Elimina el ancho mínimo para permitir que se encojan más */
+      width: 95%; /* Un poco más de margen en pantallas muy pequeñas */
+  }
+
+  .contact-map {
+      height: 250px; /* Altura más pequeña para móviles muy pequeños */
+  }
+
+  .faq-section h2 {
+      font-size: 1.8rem;
+  }
+  .faq-section p {
+      font-size: 1rem;
+  }
+}

@@ -1,0 +1,114 @@
+/* Estilos generales del footer */
+footer {
+  border-top: 1px solid #000000; /* Línea divisoria */
+  background-color: #ffffff; /* Fondo oscuro */
+  color: #000000; /* Texto blanco */
+  padding: 30px 20px; /* Espaciado interno arriba/abajo y a los lados */
+  width: 100%; /* Ocupa todo el ancho */
+  box-sizing: border-box; /* Incluye padding en el ancho total */
+  margin-top: auto; /* IMPORTANTE: Empuja el footer hacia abajo */
+}
+
+/* Contenedor de las secciones del footer (columnas) */
+.footer-content {
+  display: flex; /* Habilita Flexbox para las columnas */
+  flex-wrap: wrap; /* Permite que las columnas salten de línea en pantallas pequeñas */
+  justify-content: space-around; /* Distribuye espacio entre las columnas */
+  max-width: 1200px; /* Ancho máximo para que el contenido no se estire demasiado */
+  margin: 0 auto; /* Centra el contenido del footer */
+  gap: 20px; /* Espacio entre las columnas */
+}
+
+/* Cada sección individual del footer (Sobre Nosotros, Enlaces, Síguenos) */
+.footer-section {
+  flex: 1; /* Hace que las secciones ocupen el espacio disponible */
+  min-width: 200px; /* Ancho mínimo para que no se aplasten mucho */
+  margin-bottom: 20px; /* Espacio inferior cuando las secciones se apilan */
+}
+
+
+/* Títulos de las secciones */
+.footer-section h3 {
+  color: #000000; /* Un color de acento */
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+/* Estilos para párrafos y listas */
+.footer-section p,
+.footer-section ul {
+  font-size: 0.9em;
+  line-height: 1.5;
+  margin: 0; /* Elimina márgenes predeterminados */
+  padding: 0; /* Elimina padding predeterminado */
+}
+
+/* Quitar puntos de lista */
+.footer-section ul {
+  list-style: none;
+}
+
+/* Espaciado de elementos de lista */
+.footer-section ul li {
+  margin-bottom: 5px;
+}
+
+
+
+
+/* Estilos para los enlaces */
+.footer-section a {
+  color: #000000; /* Color de enlace */
+  text-decoration: none; /* Sin subrayado */
+  transition: color 0.2s ease; /* Efecto suave al pasar el mouse */
+}
+
+/* Estilos de íconos de contacto (si los usas) */
+.contact-info span {
+  display: block; /* Cada span en una nueva línea */
+  margin-bottom: 8px;
+}
+
+.contact-info span i {
+  margin-right: 8px; /* Espacio a la derecha del ícono */
+  color: #000000;
+}
+
+/* Estilos de íconos sociales */
+.social-icons a {
+  color: #000000;
+  font-size: 1.4em; /* Tamaño de ícono */
+  margin-right: 12px; /* Espacio entre íconos */
+  transition: color 0.2s ease;
+}
+
+/* Parte inferior del footer (Copyright) */
+.footer-bottom {
+  text-align: center; /* Centra el texto */
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 0.75em;
+  color: #000000;
+}
+
+
+
+
+/* --- Media Queries (para pantallas pequeñas) --- */
+@media (max-width: 768px) {
+  .footer-content {
+      flex-direction: column; /* Apila las secciones verticalmente */
+      align-items: center; /* Centra las secciones */
+      text-align: center; /* Centra el texto dentro de las secciones */
+  }
+
+  .footer-section {
+      min-width: unset; /* Reinicia el ancho mínimo */
+      width: 100%; /* Ocupa todo el ancho disponible */
+  }
+
+  .social-icons {
+      justify-content: center; /* Centra los íconos sociales cuando están apilados */
+      display: flex; /* Asegura que los iconos estén en línea y centrados */
+  }
+}

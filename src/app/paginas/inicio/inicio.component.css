@@ -1,0 +1,62 @@
+.carousel-inner img {
+    max-height: 800px;
+    /* Puedes ajustar este valor (por ejemplo, 400px, 600px, etc.) */
+    width: auto;
+    /* Permite que el ancho se ajuste automáticamente */
+    margin: 0 auto;
+    /* Centra la imagen si el ancho es menor al 100% del contenedor */
+    object-fit: contain;
+    /* ¡CAMBIO CLAVE! Esto asegura que la imagen se vea completa */
+    display: block;
+    /* Asegura que 'margin: auto' funcione para centrar */
+}
+
+.carousel-slide {
+    max-width: 1000px;
+    /* Ancho máximo del carrusel, ajusta según tu diseño */
+    margin: 0 auto;
+    /* Centra el carrusel horizontalmente */
+}
+
+.carousel-inner {
+
+    color: black;
+    /* Para el texto dentro de este div */
+    padding: 20px;
+    /* Opcional: para darle espacio */
+}
+
+.card {
+    width: 500px;
+    border: 1px solid rgb(0, 0, 0);
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 10px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: contain;
+}
+
+h1 {
+    text-align: center;
+    /* Centra el texto */
+    margin-bottom: 0px;
+    /* Espacio debajo del título */
+    font-weight: bold;
+    /* (Opcional) Que se vea más fuerte */
+}
